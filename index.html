@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aryan — Portfolio</title>
+  <link href="styles.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#home">Aryan</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Education / Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-left">
+        <h1>Hi, I'm <span class="accent">Aryan</span></h1>
+        <p class="lead">A passionate developer and student building meaningful projects and learning every day.</p>
+        <p class="cta-row">
+          <a class="btn" href="#projects">See my work</a>
+          <a class="btn ghost" href="https://github.com/Aryanuo" target="_blank" rel="noopener">GitHub</a>
+        </p>
+        <p class="small">Available for internships & freelance — <a href="mailto:aryan_cse_25a01065@dtu.ac.in">aryan_cse_25a01065@dtu.ac.in</a></p>
+      </div>
+
+      <div class="hero-right">
+        <img src="assets/profile.jpg" alt="Aryan profile" class="avatar-img">
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About Me</h2>
+      <p>I am a motivated student and developer studying at Delhi Technological University (DTU). I enjoy building web projects and Python projects, and improving my problem-solving skills. My work focuses on simplicity, clarity, and usefulness.</p>
+      <ul class="links-inline">
+        <li><strong>Location:</strong> Delhi, India</li>
+        <li><strong>Course:</strong> B.Tech — Computer Science Engineering</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="container skills">
+      <h2>Education / Skills</h2>
+      <div class="grid skills-grid">
+        <div class="card skill-card">
+          <img src="assets/education image.jpg" alt="Education icon" class="skill-img">
+          <h3>Education</h3>
+          <p><strong>Delhi Technological University (DTU)</strong><br>B.Tech — Computer Engineering (expected graduation: 2029)</p>
+        </div>
+
+        <div class="card skill-card">
+          <img src="assets/tech skill image.png" alt="Skill icon" class="skill-img">
+          <h3>Technical Skills</h3>
+          <ul>
+            <li>HTML, CSS</li>
+            <li>Python, C</li>
+            <li>Numpy, Pandas, Matplotlib</li>
+            <li>Git, GitHub, Deployment (GitHub Pages)</li>
+          </ul>
+        </div>
+
+        <div class="card skill-card">
+          <img src="assets/soft-skills image.png" alt="Soft skills icon" class="skill-img">
+          <h3>Soft Skills</h3>
+          <ul>
+            <li>Communication</li>
+            <li>Problem solving</li>
+            <li>Time management</li>
+            <li>Strategy (Game Theory)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="container projects">
+      <h2>Projects / Portfolio</h2>
+      <p class="muted">Below are selected projects. Replace screenshots with your own images in <code>assets/</code>.</p>
+      <div class="grid grid-projects">
+
+        <article class="project-card">
+          
+          <div class="project-body">
+            <h3>ML-Data analysis</h3>
+            <p class="muted small">Titanic Dataset analysis using Pandas, Matplotlib.</p>
+            <p>Analyzed the Titanic dataset with Pandas and visualized key survival trends using Matplotlib. Includes survival-rate charts by gender, class, and age for clear insights..</p>
+            <p class="project-links">
+              <a href="https://github.com/Aryanuo/Projects/tree/main/AIML" target="_blank" rel="noopener">Source</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          
+          <div class="project-body">
+            <h3>Python CLI games</h3>
+            <p class="muted small">Text based games using Python Libraries.</p>
+            <p>A set of Python terminal games including Rock-Paper-Scissors and Higher-Lower. These projects focus on logic building, user interaction, and clean game flow using simple Python concepts..</p>
+            <p class="project-links">
+              <a href="https://github.com/Aryanuo/Projects/tree/main/Mini%20games" target="_blank" rel="noopener">Source</a>
+              
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          
+          <div class="project-body">
+            <h3>Screen-recoder</h3>
+            <p class="muted small">Used OpenCv and pyautogui.</p>
+            <p>A simple Python-based screen recorder that captures your screen in real time and saves the output as a video file.</p>
+            <p class="project-links">
+              <a href= "https://github.com/Aryanuo/Projects/tree/main/Screen%20recorder" target="_blank" rel="noopener">Source</a>
+              
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <aside id="contact-panel" class="contact-panel" aria-label="Quick contact panel">
+    <button id="cp-toggle" class="cp-toggle" aria-expanded="true" title="Toggle contact panel">✕</button>
+
+    <div class="cp-head">
+      <strong>Contact</strong>
+      <span class="small muted">Reach out — click any row</span>
+    </div>
+
+    <div class="cp-rows">
+      <a class="cp-row" href="mailto:aryan_cse_25a01065@dtu.ac.in" title="Email">
+        <img src="assets/mail.png" alt="Email icon" class="cp-img">
+        <span class="cp-text"><b>Email</b>- touch me</span>
+      </a>
+
+      <a class="cp-row" href="https://www.linkedin.com/in/aryan-3b6a16245/" target="_blank" rel="noopener" title="LinkedIn">
+        <img src="assets/linkedin.png" alt="LinkedIn icon" class="cp-img">
+        <span class="cp-text"><b>LinkedIn</b>-touch me</span>
+      </a>
+
+      <a class="cp-row" href="https://github.com/Aryanuo" target="_blank" rel="noopener" title="GitHub">
+        <img src="assets/github.png" alt="GitHub icon" class="cp-img">
+        <span class="cp-text"><b>GitHub</b>-touch me</span>
+      </a>
+
+      <a class="cp-row" href="tel:+919891293551" title="Phone">
+        <img src="assets/telephone.png" alt="Phone icon" class="cp-img">
+        <span class="cp-text"><b>Phone</b>- touch me </span>
+      </a>
+    </div>
+
+    
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Aryan — Built with Passion ❤️ • <a href="#home">Back to top</a></p>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lb-close" class="lb-close" aria-label="Close">✕</button>
+    <img id="lb-img" src="" alt="">
+    <p id="lb-caption" class="lb-caption"></p>
+  </div>
+
+</body>
+</html>
